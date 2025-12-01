@@ -1,7 +1,7 @@
 {
   "name": "capacitor-exampleplugin",
-  "version": "0.0.1",
-  "description": "Im testing this",
+  "version": "1.0.0",
+  "description": "This is a sample Capacitor plugin created to demonstrate how to build and implement a custom Capacitor plugin that works across different platforms (web, Android, and iOS). This plugin provides a simple way to get the device's current GPS location.",
   "main": "dist/plugin.cjs.js",
   "module": "dist/esm/index.js",
   "types": "dist/esm/index.d.ts",
@@ -19,8 +19,7 @@
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/example/repo.git"
-  },
+    "url": "git+https://github.com/jokabuyasina/capacitortestplugin"  },
   "bugs": {
     "url": "https://github.com/example/repo/issues"
   },

@@ -10,7 +10,8 @@ public class MyCapacitorPluginPlugin: CAPPlugin, CAPBridgedPlugin {
     public let identifier = "MyCapacitorPluginPlugin"
     public let jsName = "MyCapacitorPlugin"
     public let pluginMethods: [CAPPluginMethod] = [
-        CAPPluginMethod(name: "echo", returnType: CAPPluginReturnPromise)
+        CAPPluginMethod(name: "echo", returnType: CAPPluginReturnPromise),
+        CAPPluginMethod(name: "getCurrentPosition", returnType: CAPPluginReturnPromise)
     ]
     private let implementation = MyCapacitorPlugin()
 
@@ -20,4 +21,9 @@ public class MyCapacitorPluginPlugin: CAPPlugin, CAPBridgedPlugin {
             "value": implementation.echo(value)
         ])
     }
+    
+    @objc func getCurrentPosition(_ call: CAPPluginCall) {
+        implementation.getCurrentLocation(call: call)
+    }
 }
+
